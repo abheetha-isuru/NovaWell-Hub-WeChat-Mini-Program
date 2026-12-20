@@ -1,0 +1,29 @@
+/* --- Custom Nav & Drawer --- */
+.custom-nav { background: #1e293b; display: flex; align-items: center; padding: 20rpx 30rpx; padding-bottom: 20rpx; }
+.hamburger { font-size: 40rpx; color: white; margin-right: 30rpx; }
+.nav-title { color: white; font-size: 34rpx; font-weight: bold; }
+
+.drawer-backdrop { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 100; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+.drawer-backdrop.show { opacity: 1; visibility: visible; }
+.drawer { position: fixed; top: 0; left: -600rpx; width: 500rpx; height: 100vh; background: #ffffff; z-index: 101; box-shadow: 4rpx 0 20rpx rgba(0,0,0,0.1); transition: left 0.3s ease; }
+.drawer.open { left: 0; }
+.drawer-header { padding: 40rpx 30rpx; border-bottom: 1rpx solid #f1f5f9; background: #1e293b; }
+.drawer-title { color: white; font-size: 36rpx; font-weight: bold; }
+.drawer-item { padding: 40rpx 30rpx; font-size: 30rpx; color: #334155; border-bottom: 1rpx solid #f1f5f9; display: flex; align-items: center; }
+.drawer-item:active { background: #f8fafc; }
+.icon { margin-right: 20rpx; font-size: 36rpx; }
+
+/* --- Main Dashboard Styles --- */
+.container { padding: 30rpx; }
+.header-title { font-size: 34rpx; font-weight: 700; color: #1e293b; margin: 40rpx 0 20rpx 10rpx; }
+.card { background: #ffffff; border-radius: 24rpx; padding: 10rpx 30rpx; box-shadow: 0 10rpx 30rpx rgba(0,0,0,0.04); }
+.item-row { padding: 35rpx 0; border-bottom: 1rpx solid #f1f5f9; }
+.item-row:last-child { border-bottom: none; }
+.label { font-size: 28rpx; color: #475569; font-weight: 600; display: block; margin-bottom: 20rpx; }
+
+.welcome-text {
+    font-size: 40rpx;
+    font-weight: 800;
+    color: #1e293b;
+    margin: 40rpx 10rpx 10rpx 10rpx;
+  }

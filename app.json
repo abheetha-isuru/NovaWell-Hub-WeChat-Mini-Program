@@ -1,0 +1,44 @@
+
+{
+  "pages": [
+    "pages/welcome/welcome",
+    "pages/login/login",
+    "pages/home-karandana/home-karandana",
+    "pages/views-karandana/views-karandana",
+    "pages/buttons-karandana/buttons-karandana",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1e293b",
+    "navigationBarTitleText": "NovaWell Hub",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#6366f1",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home-karandana/home-karandana",
+        "text": "Dashboard",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home-active.png"
+      },
+      {
+        "pagePath": "pages/views-karandana/views-karandana",
+        "text": "Controls",
+        "iconPath": "images/views.png",
+        "selectedIconPath": "images/views-active.png"
+      },
+      {
+        "pagePath": "pages/buttons-karandana/buttons-karandana",
+        "text": "Actions",
+        "iconPath": "images/buttons.png",
+        "selectedIconPath": "images/buttons-active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

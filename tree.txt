@@ -1,0 +1,64 @@
+Folder PATH listing
+Volume serial number is 0E88-C1BD
+E:.
+|   .eslintrc.js
+|   app.js
+|   app.json
+|   app.wxss
+|   project.config.json
+|   project.private.config.json
+|   sitemap.json
+|   tree.txt
+|   
++---components
+|   \---navigation-bar
+|           navigation-bar.js
+|           navigation-bar.json
+|           navigation-bar.wxml
+|           navigation-bar.wxss
+|           
++---images
+|       buttons-active.png
+|       buttons.png
+|       home-active.png
+|       home.png
+|       views-active.png
+|       views.png
+|       
+\---pages
+    +---buttons-karandana
+    |       buttons-karandana.js
+    |       buttons-karandana.json
+    |       buttons-karandana.wxml
+    |       buttons-karandana.wxss
+    |       
+    +---home-karandana
+    |       home-karandana.js
+    |       home-karandana.json
+    |       home-karandana.wxml
+    |       home-karandana.wxss
+    |       
+    +---login
+    |       login.js
+    |       login.json
+    |       login.wxml
+    |       login.wxss
+    |       
+    +---profile
+    |       profile.js
+    |       profile.json
+    |       profile.wxml
+    |       profile.wxss
+    |       
+    +---views-karandana
+    |       views-karandana.js
+    |       views-karandana.json
+    |       views-karandana.wxml
+    |       views-karandana.wxss
+    |       
+    \---welcome
+            welcome.js
+            welcome.json
+            welcome.wxml
+            welcome.wxss
+            

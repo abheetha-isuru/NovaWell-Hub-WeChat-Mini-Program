@@ -1,0 +1,29 @@
+<view class="container">
+  <view class="header-title">Wellness Tips</view>
+  <swiper class="swiper-box" indicator-dots="true" autoplay="true" interval="3000" circular="true" indicator-active-color="#ffffff">
+    <swiper-item>
+      <view class="swiper-item bg-1">Stay Hydrated</view>
+    </swiper-item>
+    <swiper-item>
+      <view class="swiper-item bg-2">Take a Break</view>
+    </swiper-item>
+    <swiper-item>
+      <view class="swiper-item bg-3">Stretch Daily</view>
+    </swiper-item>
+  </swiper>
+
+  <view class="header-title">Recent Activity</view>
+  <scroll-view class="scroll-box" scroll-y="true">
+    <view class="scroll-item" wx:for="{{[1,2,3,4,5]}}" wx:key="*this">
+      <view class="status-dot"></view>
+      <text class="item-text">Focus Session Completed #{{item}}</text>
+    </view>
+  </scroll-view>
+
+  <view class="header-title">Smart Dimmer Control</view>
+  <movable-area class="movable-area">
+    <movable-view class="movable-view" direction="all" x="100" y="100">
+      <text class="drag-text">Drag</text>
+    </movable-view>
+  </movable-area>
+</view>

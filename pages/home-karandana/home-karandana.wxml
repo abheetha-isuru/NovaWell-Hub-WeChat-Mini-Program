@@ -1,0 +1,71 @@
+<!-- Custom Navigation Bar -->
+<view class="custom-nav" style="padding-top: {{statusBarHeight}}px;">
+  <view class="hamburger" bindtap="toggleMenu">☰</view>
+  <text class="nav-title">NovaWell Dashboard</text>
+</view>
+
+<!-- Hamburger Menu Drawer -->
+<view class="drawer-backdrop {{isMenuOpen ? 'show' : ''}}" bindtap="toggleMenu"></view>
+<view class="drawer {{isMenuOpen ? 'open' : ''}}" style="padding-top: {{statusBarHeight}}px;">
+  <view class="drawer-header">
+    <text class="drawer-title">Menu</text>
+  </view>
+  <view class="drawer-item" bindtap="goToProfile">
+    <text class="icon">👤</text> User Profile
+  </view>
+  <view class="drawer-item" bindtap="onLogout">
+    <text class="icon">🚪</text> Logout
+  </view>
+</view>
+
+<!-- Main Content -->
+<scroll-view scroll-y style="height: 100vh; background-color: #f8fafc;">
+  <view class="container">
+    
+    <!-- Personalized Welcome Greeting -->
+    <view class="welcome-text">Welcome back, {{userName}}!</view>
+    
+    <!-- 4 Sliders Section -->
+    <view class="header-title">Environment Control</view>
+    <view class="card">
+      <view class="item-row">
+        <text class="label">1. Brightness (Default)</text>
+        <slider value="{{brightness}}" bindchanging="onBrightnessChange" min="0" max="100" activeColor="#6366f1" block-size="20" />
+      </view>
+      <view class="item-row">
+        <text class="label">2. Warmth (Custom Color)</text>
+        <slider value="{{warmth}}" bindchanging="onWarmthChange" min="0" max="100" activeColor="#f59e0b" block-size="20" />
+      </view>
+      <view class="item-row">
+        <text class="label">3. Stepped Slider (Step=10)</text>
+        <slider step="10" show-value activeColor="#10b981" />
+      </view>
+      <view class="item-row">
+        <text class="label">4. Disabled Slider</text>
+        <slider disabled value="50" show-value />
+      </view>
+    </view>
+
+    <!-- 4 Progress Bars Section -->
+    <view class="header-title">Wellness Progress</view>
+    <view class="card">
+      <view class="item-row">
+        <text class="label">1. Daily Steps (Standard)</text>
+        <progress percent="70" stroke-width="12" activeColor="#3b82f6" border-radius="10" />
+      </view>
+      <view class="item-row">
+        <text class="label">2. Focus Time (Green Theme)</text>
+        <progress percent="85" stroke-width="12" activeColor="#10b981" border-radius="10" />
+      </view>
+      <view class="item-row">
+        <text class="label">3. Calories (With Text)</text>
+        <progress percent="60" show-info="true" activeColor="#f59e0b" />
+      </view>
+      <view class="item-row">
+        <text class="label">4. Hydration (Thick Bar)</text>
+        <progress percent="90" stroke-width="20" activeColor="#8b5cf6" />
+      </view>
+    </view>
+    
+  </view>
+</scroll-view>

@@ -1,0 +1,23 @@
+<view class="login-container">
+  <view class="header">
+    <text class="title">{{isRegister ? 'Create Account' : 'Welcome Back'}}</text>
+    <text class="subtitle">{{isRegister ? 'Sign up to get started' : 'Login to your account'}}</text>
+  </view>
+
+  <view class="form-card">
+    <view class="input-group">
+      <text class="label">Username</text>
+      <input class="input" placeholder="Enter your username" bindinput="onUsernameInput" />
+    </view>
+    <view class="input-group">
+      <text class="label">Password</text>
+      <input class="input" password placeholder="Enter your password" bindinput="onPasswordInput" />
+    </view>
+
+    <button class="btn-submit" bindtap="onSubmit">{{isRegister ? 'Register' : 'Login'}}</button>
+
+    <view class="toggle-mode" bindtap="toggleMode">
+      {{isRegister ? 'Already have an account? Login' : 'Need an account? Register here'}}
+    </view>
+  </view>
+</view>

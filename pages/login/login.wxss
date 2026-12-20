@@ -1,0 +1,10 @@
+.login-container { min-height: 100vh; background-color: #f8fafc; padding: 60rpx 40rpx; }
+.header { margin-bottom: 60rpx; text-align: center; }
+.title { font-size: 48rpx; font-weight: bold; color: #1e293b; display: block; margin-bottom: 10rpx; }
+.subtitle { font-size: 28rpx; color: #64748b; }
+.form-card { background: #ffffff; border-radius: 24rpx; padding: 40rpx; box-shadow: 0 10rpx 30rpx rgba(0,0,0,0.05); }
+.input-group { margin-bottom: 30rpx; }
+.label { font-size: 28rpx; color: #475569; font-weight: 600; margin-bottom: 15rpx; display: block; }
+.input { width: 100%; height: 80rpx; background: #f1f5f9; border-radius: 12rpx; padding: 0 20rpx; box-sizing: border-box; font-size: 28rpx; }
+.btn-submit { background: #6366f1; color: white; border-radius: 40rpx; height: 90rpx; line-height: 90rpx; font-weight: bold; margin-top: 20rpx; box-shadow: 0 8rpx 20rpx rgba(99, 102, 241, 0.3); }
+.toggle-mode { text-align: center; font-size: 26rpx; color: #6366f1; margin-top: 30rpx; font-weight: 500; }

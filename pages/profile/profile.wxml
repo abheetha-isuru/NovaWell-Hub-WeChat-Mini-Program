@@ -1,0 +1,22 @@
+<view class="profile-container">
+  <view class="profile-card">
+    <view class="avatar">
+      <text class="avatar-text">{{usernameInitial}}</text>
+    </view>
+    <text class="username">{{username}}</text>
+    <text class="role">NovaWell Member</text>
+  </view>
+
+  <view class="info-list">
+    <view class="info-item">
+      <text class="info-label">Account Status</text>
+      <text class="info-value">Active</text>
+    </view>
+    <view class="info-item">
+      <text class="info-label">Member Since</text>
+      <text class="info-value">2026</text>
+    </view>
+  </view>
+
+  <button class="logout-btn" bindtap="onLogout">Logout</button>
+</view>

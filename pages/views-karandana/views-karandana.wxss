@@ -1,0 +1,14 @@
+.container { padding: 30rpx; background-color: #f8fafc; min-height: 100vh;}
+.header-title { font-size: 34rpx; font-weight: 700; color: #1e293b; margin: 30rpx 0 20rpx 10rpx; }
+.swiper-box { height: 300rpx; border-radius: 20rpx; overflow: hidden; box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.1); }
+.swiper-item { height: 100%; display: flex; justify-content: center; align-items: center; color: white; font-size: 40rpx; font-weight: bold; }
+.bg-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.bg-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.bg-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+.scroll-box { height: 300rpx; background: #ffffff; border-radius: 20rpx; box-shadow: 0 4rpx 20rpx rgba(0,0,0,0.05); }
+.scroll-item { display: flex; align-items: center; padding: 25rpx 30rpx; border-bottom: 1rpx solid #f1f5f9; }
+.status-dot { width: 16rpx; height: 16rpx; background: #10b981; border-radius: 50%; margin-right: 20rpx; }
+.item-text { font-size: 28rpx; color: #334155; }
+.movable-area { width: 100%; height: 300rpx; background: #e2e8f0; border-radius: 20rpx; position: relative; overflow: hidden; }
+.movable-view { width: 120rpx; height: 120rpx; background: #1e293b; border-radius: 50%; color: white; display: flex; justify-content: center; align-items: center; box-shadow: 0 8rpx 16rpx rgba(0,0,0,0.2); }
+.drag-text { font-size: 24rpx; font-weight: bold; }

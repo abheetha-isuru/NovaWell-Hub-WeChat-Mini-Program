@@ -1,0 +1,24 @@
+<view class="container">
+  <view class="header-title">Quick Actions</view>
+  <view class="subtitle">Authorized User Dashboard</view>
+
+  <!-- Effect 1: Solid -->
+  <button class="btn btn-solid" hover-class="btn-solid-hover">
+    <view class="btn-name">KARANDANA GAMARALALAGE ABHEETHA ISURU KUMARA</view>
+    <view class="btn-id">ID: 2520230079</view>
+  </button>
+
+  <!-- Effect 2: Outline (JS controlled) -->
+  <view class="btn btn-outline {{isPressed ? 'btn-outline-pressed' : ''}}" 
+        bindtouchstart="onPressStart" 
+        bindtouchend="onPressEnd">
+    <view class="btn-name">KARANDANA GAMARALALAGE ABHEETHA ISURU KUMARA</view>
+    <view class="btn-id">ID: 2520230079</view>
+  </view>
+
+  <!-- Effect 3: Gradient -->
+  <button class="btn btn-gradient" hover-class="btn-gradient-hover">
+    <view class="btn-name">KARANDANA GAMARALALAGE ABHEETHA ISURU KUMARA</view>
+    <view class="btn-id">ID: 2520230079</view>
+  </button>
+</view>

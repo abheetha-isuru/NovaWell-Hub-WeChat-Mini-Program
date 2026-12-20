@@ -1,0 +1,85 @@
+.container { 
+    padding: 40rpx; 
+    background-color: #f8fafc; 
+    min-height: 100vh; 
+  }
+  
+  .header-title { 
+    font-size: 36rpx; 
+    font-weight: 700; 
+    color: #1e293b; 
+    text-align: center; 
+    margin-bottom: 10rpx; 
+  }
+  
+  .subtitle { 
+    font-size: 24rpx; 
+    color: #64748b; 
+    text-align: center; 
+    margin-bottom: 50rpx; 
+  }
+  
+  /* Adjusted button to handle multi-line text */
+  .btn { 
+    width: 100%; 
+    padding: 25rpx 20rpx; 
+    text-align: center; 
+    border-radius: 40rpx; 
+    margin-bottom: 40rpx; 
+    box-sizing: border-box; 
+    transition: all 0.2s ease; 
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .btn-name {
+    font-size: 26rpx;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 8rpx;
+  }
+  
+  .btn-id {
+    font-size: 24rpx;
+    font-weight: 500;
+    opacity: 0.9;
+  }
+  
+  /* Button 1: Solid */
+  .btn-solid { 
+    background-color: #6366f1; 
+    color: #ffffff; 
+    box-shadow: 0 8rpx 20rpx rgba(99, 102, 241, 0.3); 
+  }
+  
+  .btn-solid-hover { 
+    background-color: #4f46e5; 
+    transform: translateY(2rpx) scale(0.98); 
+  }
+  
+  /* Button 2: Outline */
+  .btn-outline { 
+    background-color: transparent; 
+    color: #6366f1; 
+    border: 4rpx solid #6366f1; 
+  }
+  
+  .btn-outline-pressed { 
+    background-color: #6366f1; 
+    color: #ffffff; 
+    transform: scale(0.95); 
+  }
+  
+  /* Button 3: Gradient */
+  .btn-gradient { 
+    background: linear-gradient(135deg, #f43f5e, #fb7185); 
+    color: #ffffff; 
+    box-shadow: 0 8rpx 20rpx rgba(244, 63, 94, 0.3); 
+  }
+  
+  .btn-gradient-hover { 
+    transform: translateY(4rpx) scale(0.96); 
+  }
